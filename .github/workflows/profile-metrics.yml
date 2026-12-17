@@ -1,14 +1,6 @@
 name: Refresh profile metrics
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - "README.md"
-      - ".github/workflows/profile-metrics.yml"
-  schedule:
-    - cron: "17 */6 * * *"
   workflow_dispatch:
 
 permissions:

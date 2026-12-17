@@ -1,32 +1,27 @@
-<div align="center">
+<h1 align="center">Kurt Cobain Vázquez Sánchez</h1>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/profile-macos-mobile.svg" />
-  <img align="top" width="100%" src="./assets/profile-macos.svg" alt="kortCobein profile inside a macOS-style window" />
-</picture>
+<p align="center">
+  <strong>CEO de <a href="https://github.com/iokort">ioKort</a></strong> &nbsp;·&nbsp; Desarrollador de software &nbsp;·&nbsp; México
+</p>
 
-<img align="top" width="100%" src="./assets/profile-content.svg" alt="Development areas and technologies" />
+Dirijo [ioKort](https://iokort.com) y desarrollo aplicaciones móviles y web. Me encargo de definir qué construir y cómo llevarlo a producción. Trabajo tanto en la arquitectura de las API como en las pantallas que la gente usa a diario.
 
-<br />
+Mi proyecto principal es **Portal UT**. En una sola aplicación, estudiantes, docentes y personal administrativo pueden consultar su horario y acceder a las funciones de su perfil. Uno de los retos de diseño es que una misma persona puede tener más de un rol.
 
-<a href="https://github.com/kortCobein">
-  <img
-    width="100%"
-    src="https://raw.githubusercontent.com/kortCobein/kortCobein/profile-assets/trophy.svg"
-    alt="GitHub trophies"
-  />
-</a>
+<h2 align="center">Proyectos públicos</h2>
 
-<br />
+| Proyecto | Qué permite hacer |
+| :--- | :--- |
+| [Bootstrap Atlas](https://github.com/kortCobein/Bootstrap-Atlas) | Explorar tecnologías web y construir páginas con un editor visual en React y TypeScript. |
+| [SEAES · UTSJR](https://github.com/kortCobein/seaes) | Consultar y consolidar indicadores académicos. Los archivos de Excel se procesan en el navegador y permanecen en el equipo. |
+| [Control](https://github.com/kortCobein/control) | Incorporar controles reutilizables de C# a formularios de Windows desde el diseñador de Visual Studio. |
+| [Fundamentos de Programación](https://github.com/iokort/Fundamentos-de-Programacion) | Practicar lógica, condicionales y ciclos en C# con 50 ejercicios ordenados por dificultad. |
 
-<a href="https://github.com/kortCobein">
-  <img
-    width="100%"
-    src="https://raw.githubusercontent.com/kortCobein/kortCobein/profile-assets/activity-90d.svg"
-    alt="GitHub contribution activity for the last 90 days"
-  />
-</a>
-
-<a href="mailto:kortcobein@iokort.com" title="Email"><img align="top" width="14.2857%" src="./assets/social-email.svg" alt="Email" /></a><a href="https://iokort.com/" title="iokort.com"><img align="top" width="14.2857%" src="./assets/social-website.svg" alt="iokort.com" /></a><a href="https://www.instagram.com/kort.cvs.io/" title="Instagram"><img align="top" width="14.2857%" src="./assets/social-instagram.svg" alt="Instagram" /></a><a href="https://www.facebook.com/profile.php?id=61593048603074" title="Facebook"><img align="top" width="14.2857%" src="./assets/social-facebook.svg" alt="Facebook" /></a><a href="https://www.threads.com/@kort.cvs.io" title="Threads"><img align="top" width="14.2857%" src="./assets/social-threads.svg" alt="Threads" /></a><a href="https://wa.me/524271020130" title="WhatsApp"><img align="top" width="14.2857%" src="./assets/social-whatsapp.svg" alt="WhatsApp" /></a><a href="https://me.developers.google.com/u/111955133501125373518" title="Google Developer Profile"><img align="top" width="14.2857%" src="./assets/social-google.svg" alt="Google Developer Profile" /></a>
-
-</div>
+<p align="center">
+  <a href="https://iokort.com"><img src="https://iokort.com/media/img/iokort" alt="ioKort" width="200"></a>
+</p>
+<p align="center">
+  <a href="https://code.iokort.com">Código de ioKort</a> &nbsp;·&nbsp;
+  <a href="https://github.com/orgs/iokort/discussions">Comunidad</a> &nbsp;·&nbsp;
+  <a href="mailto:kortcobein@iokort.com">kortcobein@iokort.com</a>
+</p>
